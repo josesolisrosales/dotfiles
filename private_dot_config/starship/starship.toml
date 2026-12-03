@@ -12,10 +12,13 @@ $line_break\
 $username\
 $directory\
 $git_branch\
+$git_status\
+$cmd_duration\
 $line_break\
-$time\
 $jobs\
 $character"""
+
+right_format= '$time'
 
 # Disable the package module, hiding it from the prompt completely
 [package]
