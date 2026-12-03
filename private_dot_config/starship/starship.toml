@@ -32,7 +32,17 @@ disabled = false
 symbol = '☸ '
 format = '[$symbol$context( \($namespace\))]($style) '
 style = 'cyan bold'
-format = '[\(k8s:](bold) [$context](underline bright-purple)/[$namespace](underline bright-purple)[\)](bold) '
+
+[[kubernetes.contexts]]
+context_pattern = '*prod.*'
+context_alias = '$name'
+style = 'red bold'
+
+[custom.kubie_depth]
+when = '[ "${KUBIE_DEPTH:-0}" -gt 1 ]'
+command = 'echo $KUBIE_DEPTH'
+format = '[⧉$output ]($style)'
+style = 'yellow bold'
 
 [character]
 success_symbol = '[>](bold green)'
