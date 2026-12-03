@@ -5,7 +5,7 @@
 add_newline = true
 format = """
 $kubernetes\
-$custom.kubie\
+${custom.kubie_depth}\
 $aws\
 $python\
 $line_break\
@@ -41,7 +41,7 @@ style = 'red bold'
 [custom.kubie_depth]
 when = '[ "${KUBIE_DEPTH:-0}" -gt 1 ]'
 command = 'echo $KUBIE_DEPTH'
-format = '[⧉$output ]($style)'
+format = '[output ]($style)'
 style = 'yellow bold'
 
 [character]
