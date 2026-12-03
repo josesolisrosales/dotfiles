@@ -29,7 +29,7 @@ truncation_symbol = ".../"
 
 [kubernetes]
 disabled = false
-symbol = '☸ '
+symbol = 'k8s: '
 format = '[$symbol$context( \($namespace\))]($style) '
 style = 'cyan bold'
 
