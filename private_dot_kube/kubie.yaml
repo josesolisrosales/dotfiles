@@ -3,7 +3,7 @@ behavior:
   validate_namespaces: true
   allow_multiple_context_patterns: true
 prompt:
-  disable: false
+  disable: true
   show_depth: true
   zsh_use_rps1: true
 hooks:
