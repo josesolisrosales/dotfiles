@@ -5,6 +5,7 @@
 add_newline = true
 format = """
 $kubernetes\
+$custom\
 $aws\
 $python\
 $line_break\
