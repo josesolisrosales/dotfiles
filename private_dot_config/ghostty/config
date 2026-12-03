@@ -1,2 +1,5 @@
 theme =  Monokai Pro Spectrum
 background-opacity = 0.9
+font-family = "JetBrainsMono Nerd Font"
+font-style = Medium
+font-thicken = true
