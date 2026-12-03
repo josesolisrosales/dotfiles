@@ -5,7 +5,7 @@
 add_newline = true
 format = """
 $kubernetes\
-$custom\
+$custom.kubie\
 $aws\
 $python\
 $line_break\
