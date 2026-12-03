@@ -28,8 +28,16 @@ disabled = true
 format = '[as](bold) [$user]($style) '
 
 [directory]
-disabled = false
 truncation_symbol = ".../"
+truncate_to_repo = true
+
+[git_status]
+style = 'bold yellow'
+
+[cmd_duration]
+min_time = 2000
+format = '[took $duration]($style)'
+style = 'bold yellow'
 
 [kubernetes]
 disabled = false
@@ -53,6 +61,9 @@ error_symbol = '[>](bold red)'
 
 [time]
 disabled = false
+time_format = '%H:%M:%S'
+format = '[$time]($style)'
+style = 'dimmed white'
 
 [aws]
 disabled = false
@@ -60,7 +71,8 @@ format = '[AWS:](bold) [$profile](underline bright-blue) '
 
 [python]
 disabled = false
-format = '[🐍 $virtualenv]($style) '
+symbol = "\ue73c"
+format = '[$symbol $virtualenv]($style) '
 style = 'bold yellow'
 # Only show when in a virtual environment
 detect_extensions = []
