@@ -34,7 +34,7 @@ format = '[$symbol$context( \($namespace\))]($style) '
 style = 'cyan bold'
 
 [[kubernetes.contexts]]
-context_pattern = '*prod.*'
+context_pattern = '^.*prod.*$'
 style = 'red bold'
 
 [custom.kubie_depth]
