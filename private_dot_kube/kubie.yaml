@@ -1,0 +1,13 @@
+shell: zsh
+behavior:
+  validate_namespaces: true
+  allow_multiple_context_patterns: true
+prompt:
+  disable: false
+  show_depth: true
+  zsh_use_rps1: true
+hooks:
+  start_ctx: |
+    case "$KUBIE_ACTIVE_CONTEXT" in
+      *prod*) echo "⚠️  PROD context: $KUBIE_ACTIVE_CONTEXT" ;;
+    esac
