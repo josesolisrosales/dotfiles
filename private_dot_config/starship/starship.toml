@@ -41,7 +41,7 @@ style = 'red bold'
 [custom.kubie_depth]
 when = '[ "${KUBIE_DEPTH:-0}" -gt 1 ]'
 command = 'echo $KUBIE_DEPTH'
-format = '[output ]($style)'
+format = '[DEPTH: $output ]($style)'
 style = 'yellow bold'
 
 [character]
