@@ -18,7 +18,7 @@ $line_break\
 $jobs\
 $character"""
 
-right_format= '$time'
+
 
 # Disable the package module, hiding it from the prompt completely
 [package]
@@ -60,7 +60,7 @@ success_symbol = '[>](bold green)'
 error_symbol = '[>](bold red)'
 
 [time]
-disabled = false
+disabled = true
 time_format = '%H:%M:%S'
 format = '[$time]($style)'
 style = 'dimmed white'
